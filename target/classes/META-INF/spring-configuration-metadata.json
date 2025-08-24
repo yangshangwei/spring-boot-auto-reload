@@ -1,0 +1,36 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "com.example.autoreload.config.AppConfig",
+      "sourceType": "com.example.autoreload.config.AppConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.max-retries",
+      "type": "java.lang.Integer",
+      "description": "最大重试次数 默认值：2次",
+      "sourceType": "com.example.autoreload.config.AppConfig"
+    },
+    {
+      "name": "app.name",
+      "type": "java.lang.String",
+      "description": "应用名称 默认值：SpringBoot热更新示例",
+      "sourceType": "com.example.autoreload.config.AppConfig"
+    },
+    {
+      "name": "app.timeout",
+      "type": "java.lang.Integer",
+      "description": "接口超时时间（毫秒） 默认值：3000ms（3秒）",
+      "sourceType": "com.example.autoreload.config.AppConfig"
+    },
+    {
+      "name": "app.version",
+      "type": "java.lang.String",
+      "description": "应用版本 默认值：1.0.0",
+      "sourceType": "com.example.autoreload.config.AppConfig"
+    }
+  ],
+  "hints": []
+}
